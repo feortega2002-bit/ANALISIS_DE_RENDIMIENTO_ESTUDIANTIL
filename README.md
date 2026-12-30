@@ -43,7 +43,7 @@ Será que los estudiantes que sacaron malas notas en matemáticas ¿también lo 
 
 Se observa una correlación significativa cercana a 1 por lo que los estudiantes que sacaron mala nota en matemáticas tiene una correlación de 0.81 y 0.8 en las demás materias por lo que si tiene relacion y mas si se observa en lectura y escritura, por tanto se lleva a la conclusion. Un estudiante que le va mal en escritura también le va a ir mal en lectura, y un estudiante que le va mal en matematica con menos correlacion pero siendo esta también significativa le podría ir mal en escritura como en lectura.
 
-Otra pregunta que se podría generar con la base de dato analizada,  el nivel educativo de los padres son relevantes con respecto a las notas analizadas o si el almuerzo tiene relevancia....
+Otra pregunta que se podría generar con la base de dato analizada,  el nivel educativo de los padres son relevantes con respecto a las notas analizadas ....
 | parental level of education   |   math score |   reading score |   writing score |
 |:------------------------------|-------------:|----------------:|----------------:|
 | associate's degree            |      67.8829 |         70.9279 |         69.8964 |
@@ -53,4 +53,23 @@ Otra pregunta que se podría generar con la base de dato analizada,  el nivel ed
 | some college                  |      67.1283 |         69.4602 |         68.8407 |
 | some high school              |      63.4972 |         66.9385 |         64.8883 |
 
+a simple vista se nota que el entorno educativo familiar pesa con mayor fuerza en las competencias verbales que en el cálculo. De hecho, en casi todos los segmentos lectura y escritura se sitúan por encima de matemáticas, salvo en high school, donde escritura (62.45) queda prácticamente empatada con matemáticas (62.14). y que los padres con niveles educativos con master sobresalen por encima del resto, pero esto es suficiente para sacar conclusiones de casualidad con respecto a las notas educativas de los estudiantes..
 
+se realizo mediante estadistica descriptiva la media, mediana, desviación estándar e IQR para detectar desbalance de grupos o asimetría antes de concluir con pruebas no paramétricas cuando corresponda (por ejemplo, Kruskal-Wallis y p-valor)
+
+Resumen por nivel educativo (Markdown):
+| parental level of education   |   n |   mediana |    q1 |    q3 |   IQR |
+|:------------------------------|----:|----------:|------:|------:|------:|
+| associate's degree            | 222 |     69.67 | 58.67 | 79    | 20.33 |
+| bachelor's degree             | 118 |     71.16 | 64.08 | 80.67 | 16.59 |
+| high school                   | 196 |     65    | 53.92 | 72.67 | 18.75 |
+| master's degree               |  59 |     73.33 | 63.16 | 85.5  | 22.34 |
+| some college                  | 226 |     68.67 | 60    | 78    | 18    |
+| some high school              | 179 |     66.67 | 55.66 | 76.5  | 20.84 |
+
+Contraste estadístico (Markdown):
+| prueba         |     H |   p-valor |   epsilon² |    N |   grupos |
+|:---------------|------:|----------:|-----------:|-----:|---------:|
+| Kruskal-Wallis | 44.73 | 1.648e-08 |    0.03997 | 1000 |        6 |
+
+Al revisar el contraste de Kruskal-Wallis, el estadístico H = 44.73 refleja un desbalance real en los rangos de los 6 niveles educativos parentales y el p-valor (1.648e-08) queda muy por debajo del umbral de 0.05 (5 %), por lo que se rechaza la hipótesis nula: al menos un grupo difiere del resto. Sin embargo, el tamaño del efecto epsilon²\approx 0.040) aterriza el hallazgo y muestra que solo cerca del 4 % de la variación en rangos responde al nivel educativo parental.Si llevamos esto a la distribución de las cajas, los rangos efectivamente cambian entre grupos, aunque se traslapan bastante. Es cierto que a mayor nivel educativo parental aumenta la probabilidad de ver medianas más altas —como en master's degree, cuya concentración se ubica por encima del resto y parte de un piso mayor—, pero al pesar apenas un 4 % en conjunto y no aislar otras variables, estos datos sirven como contexto, no como una relación causal ni como una sentencia sobre el rendimiento de un alumno en particular.En cuanto a la dispersión interna respecto a la mediana, tomando como referencia some college (n = 226), q1 (60.00) se ubica a 8.67 puntos de la mediana (68.67) y q3 (78.00) a 9.33 puntos. La diferencia entre ambos lados es mínima, lo que muestra un 50 % central bastante equilibrado —con los valores extremos concentrados fuera de los bigotes en la cola baja— y un IQR de 18.00, reflejo de una dispersión moderada.
