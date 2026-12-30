@@ -73,3 +73,29 @@ Contraste estadístico (Markdown):
 | Kruskal-Wallis | 44.73 | 1.648e-08 |    0.03997 | 1000 |        6 |
 
 Al revisar el contraste de Kruskal-Wallis, el estadístico H = 44.73 refleja un desbalance real en los rangos de los 6 niveles educativos parentales y el p-valor (1.648e-08) queda muy por debajo del umbral de 0.05 (5 %), por lo que se rechaza la hipótesis nula: al menos un grupo difiere del resto. Sin embargo, el tamaño del efecto epsilon²\approx 0.040) aterriza el hallazgo y muestra que solo cerca del 4 % de la variación en rangos responde al nivel educativo parental.Si llevamos esto a la distribución de las cajas, los rangos efectivamente cambian entre grupos, aunque se traslapan bastante. Es cierto que a mayor nivel educativo parental aumenta la probabilidad de ver medianas más altas —como en master's degree, cuya concentración se ubica por encima del resto y parte de un piso mayor—, pero al pesar apenas un 4 % en conjunto y no aislar otras variables, estos datos sirven como contexto, no como una relación causal ni como una sentencia sobre el rendimiento de un alumno en particular.En cuanto a la dispersión interna respecto a la mediana, tomando como referencia some college (n = 226), q1 (60.00) se ubica a 8.67 puntos de la mediana (68.67) y q3 (78.00) a 9.33 puntos. La diferencia entre ambos lados es mínima, lo que muestra un 50 % central bastante equilibrado —con los valores extremos concentrados fuera de los bigotes en la cola baja— y un IQR de 18.00, reflejo de una dispersión moderada.
+
+
+Buscando tener mas argumentos para encontrar alguna casualidad entre las variables (parental level of education, test preparation course, lunch) con respecto al promedio de los estudiantes, se busco la forma de mirar el nivel de significancia y que puntos aumentan cada una con respecto al promedio mediante una ecuacion lineal de minimo cuadrado ordinarios con un modelo aditivo.
+dando un modelo con estas caracteristicas.
+
+	R cuadrado	R cuadrado ajustado	  
+	0.203940	      0.198323	   
+
+  Coeficientes HC3 - modelo Aditivo:
+|                                                  |   coef |   IC95% inferior |   IC95% superior |   p-valor |
+|:-------------------------------------------------|-------:|-----------------:|-----------------:|----------:|
+| Intercept                                        | 64.084 |           62.193 |           65.974 |  0        |
+| lunch = free/reduced                             | -8.905 |          -10.603 |           -7.207 |  8.54e-25 |
+| test_preparation_course = completed              |  7.678 |            6.053 |            9.303 |  2.05e-20 |
+| parental_level_of_education = associate's degree |  5.738 |            3.301 |            8.176 |  3.95e-06 |
+| parental_level_of_education = bachelor's degree  |  8.168 |            5.221 |           11.114 |  5.55e-08 |
+| parental_level_of_education = master's degree    | 10.535 |            6.949 |           14.121 |  8.49e-09 |
+| parental_level_of_education = some college       |  4.89  |            2.491 |            7.288 |  6.45e-05 |
+| parental_level_of_education = some high school   |  0.756 |           -1.92  |            3.433 |  0.58     |
+
+donde se podria relacionar a varias conclusiones
+El almuerzo, el curso de preparación y el nivel educativo de los padres están asociados significativamente con el promedio de los estudiantes.
+Tener almuerzo gratuito o reducido se asocia con 8,9 puntos menos frente al estándar, manteniendo lo demás constante.
+Completar el curso de preparación se asocia con 7,7 puntos más Frente a padres con high school, 
+los niveles desde some college hasta maestría se asocian con entre 4,9 y 10,5 puntos más. Some high school no muestra una diferencia significativa.
+El modelo explica el 20,4 % de la variabilidad del promedio, así que hay otros factores importantes que no están incluidos
