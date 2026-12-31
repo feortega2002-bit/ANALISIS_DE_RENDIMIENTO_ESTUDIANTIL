@@ -76,13 +76,11 @@ Al revisar el contraste de Kruskal-Wallis, el estadístico H = 44.73 refleja un 
 
 ------------
 ------------
-MODELO DE REGRESION
+# MODELO DE REGRESION
 Buscando tener mas argumentos para encontrar alguna causalidad entre las variables (parental level of education, test preparation course, lunch) con respecto al promedio de los estudiantes, se busco la forma de mirar el nivel de significancia y que puntos aumentan cada una con respecto al promedio mediante una ecuacion lineal de minimo cuadrado ordinarios con un modelo aditivo.
 dando un modelo con estas caracteristicas.
 
-Selección y diagnóstico del modelo
-
-Se probó una interacción entre almuerzo y curso. No fue significativa y no mejoró el R² ajustado, por lo que se eligió el modelo aditivo.
+Selección y diagnóstico del modelo: Se probó una interacción entre almuerzo y curso. No fue significativa y no mejoró el R² ajustado, por lo que se eligió el modelo aditivo.
 
 
 	R cuadrado	R cuadrado ajustado	  
@@ -115,6 +113,5 @@ El modelo explica el 20,4 % de la variabilidad del promedio, así que hay otros 
 por lo que en conclusión
 El perfil con mayor promedio estimado (82,3) es el de un estudiante con almuerzo estándar, curso completado y padres con maestría, frente a 55,2 para uno con almuerzo reducido, sin curso y padres con high school. Sin embargo, el modelo explica apenas el 20,4 % de la variación del promedio, por lo que existe una amplia variabilidad individual: un estudiante del segundo perfil puede obtener un promedio superior al de uno del primero. Además, al tratarse de datos observacionales, estos resultados muestran asociaciones y no relaciones de causa y efecto."
 
-Limitaciones
-
+# Limitaciones
 Los datos son observacionales y faltan variables, como hábitos de estudio o notas previas. Hay mucha variación entre estudiantes con el mismo perfil.
