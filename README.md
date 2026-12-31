@@ -10,7 +10,7 @@ Ahora, al tener calificación dividida por género veremos como fue el rendimien
 | female   |      63.6332 |         72.6081 |         72.4672 |
 | male     |      68.7282 |         65.473  |         63.3112 |
 
-En términos generales el promedio de toda la data analizada de los estudiantes esta muy por debajo de un buen promedio, la media está rondando entre 66 y 70 entre las diferentes materias analizadas, demostrando una desviación estándar no tan lejana causa de la cercanía entre mediana y media de los valores 
+En términos generales el promedio de toda la data analizada de los estudiantes esta muy por debajo de un buen promedio, la media está rondando entre 66 y 70 entre las diferentes materias analizadas, La media y la mediana son cercanas, lo que sugiere poca asimetría
 |        |   math score |   reading score |   writing score |
 |:-------|-------------:|----------------:|----------------:|
 | mean   |      66.089  |         69.169  |         68.054  |
@@ -32,7 +32,7 @@ promedio >= 80: return 'B'
 promedio >= 70: return 'C'
 promedio >= 60: return 'D'
 
-Solo 52 estudiantes sacaron un promedio igual o mayor a 90 y solo 146 estudiantes sacaron igual o mayor a 80, y 802 estudiantes estuvieron por debajo de 80. 
+Solo 52 estudiantes sacaron un promedio igual o mayor a 90 y 146 estudiantes sacaron entre 80 y 89,9, y 802 estudiantes estuvieron por debajo de 80. 
 
 Será que los estudiantes que sacaron malas notas en matemáticas ¿también lo hicieron con las otras dos materias?
 |               |   math score |   reading score |   writing score |
@@ -72,7 +72,7 @@ Contraste estadístico (Markdown):
 |:---------------|------:|----------:|-----------:|-----:|---------:|
 | Kruskal-Wallis | 44.73 | 1.648e-08 |    0.03997 | 1000 |        6 |
 
-Al revisar el contraste de Kruskal-Wallis, el estadístico H = 44.73 refleja un desbalance real en los rangos de los 6 niveles educativos parentales y el p-valor (1.648e-08) queda muy por debajo del umbral de 0.05 (5 %), por lo que se rechaza la hipótesis nula: al menos un grupo difiere del resto. Sin embargo, el tamaño del efecto epsilon²= 0.040) aterriza el hallazgo y muestra que solo cerca del 4 % de la variación en rangos responde al nivel educativo parental.Si llevamos esto a la distribución de las cajas, los rangos efectivamente cambian entre grupos, aunque se traslapan bastante. Es cierto que a mayor nivel educativo parental aumenta la probabilidad de ver medianas más altas —como en master's degree, cuya concentración se ubica por encima del resto y parte de un piso mayor—, pero al pesar apenas un 4 % en conjunto y no aislar otras variables, estos datos sirven como contexto, no como una relación causal ni como una sentencia sobre el rendimiento de un alumno en particular.En cuanto a la dispersión interna respecto a la mediana, tomando como referencia some college (n = 226), q1 (60.00) se ubica a 8.67 puntos de la mediana (68.67) y q3 (78.00) a 9.33 puntos. La diferencia entre ambos lados es mínima, lo que muestra un 50 % central bastante equilibrado —con los valores extremos concentrados fuera de los bigotes en la cola baja— y un IQR de 18.00, reflejo de una dispersión moderada.
+Al revisar el contraste de Kruskal-Wallis, el estadístico H = 44.73 refleja un desbalance real en los rangos de los 6 niveles educativos parentales y el p-valor (1.648e-08) queda muy por debajo del umbral de 0.05 (5 %), por lo que se rechaza la hipótesis nula: al menos un grupo difiere del resto. Sin embargo, el tamaño del efecto eta² basado en H= 0.040) aterriza el hallazgo y muestra que solo cerca del 4 % de la variación en rangos responde al nivel educativo parental.Si llevamos esto a la distribución de las cajas, los rangos efectivamente cambian entre grupos, aunque se traslapan bastante. Es cierto que a mayor nivel educativo parental aumenta la probabilidad de ver medianas más altas —como en master's degree, cuya concentración se ubica por encima del resto y parte de un piso mayor—, pero al pesar apenas un 4 % en conjunto y no aislar otras variables, estos datos sirven como contexto, no como una relación causal ni como una sentencia sobre el rendimiento de un alumno en particular.En cuanto a la dispersión interna respecto a la mediana, tomando como referencia some college (n = 226), q1 (60.00) se ubica a 8.67 puntos de la mediana (68.67) y q3 (78.00) a 9.33 puntos. La diferencia entre ambos lados es mínima, lo que muestra un 50 % central bastante equilibrado —con los valores extremos concentrados fuera de los bigotes en la cola baja— y un IQR de 18.00, reflejo de una dispersión moderada.
 
 
 Buscando tener mas argumentos para encontrar alguna causalidad entre las variables (parental level of education, test preparation course, lunch) con respecto al promedio de los estudiantes, se busco la forma de mirar el nivel de significancia y que puntos aumentan cada una con respecto al promedio mediante una ecuacion lineal de minimo cuadrado ordinarios con un modelo aditivo.
