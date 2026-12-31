@@ -78,6 +78,11 @@ Al revisar el contraste de Kruskal-Wallis, el estadístico H = 44.73 refleja un 
 Buscando tener mas argumentos para encontrar alguna causalidad entre las variables (parental level of education, test preparation course, lunch) con respecto al promedio de los estudiantes, se busco la forma de mirar el nivel de significancia y que puntos aumentan cada una con respecto al promedio mediante una ecuacion lineal de minimo cuadrado ordinarios con un modelo aditivo.
 dando un modelo con estas caracteristicas.
 
+Selección y diagnóstico del modelo
+
+Se probó una interacción entre almuerzo y curso. No fue significativa y no mejoró el R² ajustado, por lo que se eligió el modelo aditivo.
+
+
 	R cuadrado	R cuadrado ajustado	  
 	0.203940	      0.198323	   
 
@@ -93,6 +98,10 @@ dando un modelo con estas caracteristicas.
 | parental_level_of_education = some college       |  4.89  |            2.491 |            7.288 |  6.45e-05 |
 | parental_level_of_education = some high school   |  0.756 |           -1.92  |            3.433 |  0.58     |
 
+Multicolinealidad: sin problemas relevantes (VIF < 2).
+Heterocedasticidad: Breusch-Pagan no rechaza la homocedasticidad (p = 0,195).
+Normalidad: Jarque-Bera la rechaza (p = 0,008), aunque la desviación es leve.
+
 donde se podria relacionar a varias conclusiones
 El almuerzo, el curso de preparación y el nivel educativo de los padres están asociados significativamente con el promedio de los estudiantes.
 Tener almuerzo gratuito o reducido se asocia con 8,9 puntos menos frente al estándar, manteniendo lo demás constante.
@@ -101,3 +110,7 @@ los niveles desde some college hasta maestría se asocian con entre 4,9 y 10,5 p
 El modelo explica el 20,4 % de la variabilidad del promedio, así que hay otros factores importantes que no están incluido.
 por lo que en conclusión
 El perfil con mayor promedio estimado (82,3) es el de un estudiante con almuerzo estándar, curso completado y padres con maestría, frente a 55,2 para uno con almuerzo reducido, sin curso y padres con high school. Sin embargo, el modelo explica apenas el 20,4 % de la variación del promedio, por lo que existe una amplia variabilidad individual: un estudiante del segundo perfil puede obtener un promedio superior al de uno del primero. Además, al tratarse de datos observacionales, estos resultados muestran asociaciones y no relaciones de causa y efecto."
+
+Limitaciones
+
+Los datos son observacionales y faltan variables, como hábitos de estudio o notas previas. Hay mucha variación entre estudiantes con el mismo perfil.
