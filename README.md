@@ -99,8 +99,10 @@ Se probó una interacción entre almuerzo y curso. No fue significativa y no mej
 | parental_level_of_education = some high school   |  0.756 |           -1.92  |            3.433 |  0.58     |
 
 Multicolinealidad: sin problemas relevantes (VIF < 2).
+
 Heterocedasticidad: Breusch-Pagan no rechaza la homocedasticidad (p = 0,195).
-Normalidad: Jarque-Bera la rechaza (p = 0,008), aunque la desviación es leve.
+
+Normalidad: Jarque-Bera la rechaza (p = 0,008), aunque la desviación es leve
 
 donde se podria relacionar a varias conclusiones
 El almuerzo, el curso de preparación y el nivel educativo de los padres están asociados significativamente con el promedio de los estudiantes.
