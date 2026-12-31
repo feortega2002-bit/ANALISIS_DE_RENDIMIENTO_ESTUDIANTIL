@@ -99,3 +99,6 @@ Tener almuerzo gratuito o reducido se asocia con 8,9 puntos menos frente al est�
 Completar el curso de preparación se asocia con 7,7 puntos más Frente a padres con high school, 
 los niveles desde some college hasta maestría se asocian con entre 4,9 y 10,5 puntos más. Some high school no muestra una diferencia significativa.
 El modelo explica el 20,4 % de la variabilidad del promedio, así que hay otros factores importantes que no están incluidos
+
+por lo que en conclusion
+El perfil con mayor promedio estimado (82,3) es el de un estudiante con almuerzo estándar, curso completado y padres con maestría, frente a 55,2 para uno con almuerzo reducido, sin curso y padres con high school. Sin embargo, el modelo explica apenas el 20,4 % de la variación del promedio, por lo que existe una amplia variabilidad individual: un estudiante del segundo perfil puede obtener un promedio superior al de uno del primero. Además, al tratarse de datos observacionales, estos resultados muestran asociaciones y no relaciones de causa y efecto."
