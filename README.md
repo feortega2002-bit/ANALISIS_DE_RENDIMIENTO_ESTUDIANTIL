@@ -53,7 +53,7 @@ Otra pregunta que se podría generar con la base de dato analizada,  el nivel ed
 | some college                  |      67.1283 |         69.4602 |         68.8407 |
 | some high school              |      63.4972 |         66.9385 |         64.8883 |
 
-a simple vista se nota que el entorno educativo familiar pesa con mayor fuerza en las competencias verbales que en el cálculo. De hecho, en casi todos los segmentos lectura y escritura se sitúan por encima de matemáticas, salvo en high school, donde escritura (62.45) queda prácticamente empatada con matemáticas (62.14). y que los padres con niveles educativos con master sobresalen por encima del resto, ¿pero esto es suficiente para sacar conclusiones de casualidad con respecto a las notas educativas de los estudiantes?..
+A simple vista se nota que el entorno educativo familiar pesa con mayor fuerza en las competencias verbales que en el cálculo. De hecho, en casi todos los segmentos lectura y escritura se sitúan por encima de matemáticas, salvo en high school, donde escritura (62.45) queda prácticamente empatada con matemáticas (62.14). y que los padres con niveles educativos con master sobresalen por encima del resto, ¿pero esto es suficiente para sacar conclusiones de causualidad con respecto a las notas educativas de los estudiantes?..
 
 se realizo mediante estadistica descriptiva la media, mediana, desviación estándar e IQR para detectar desbalance de grupos o asimetría antes de concluir con pruebas no paramétricas cuando corresponda (por ejemplo, Kruskal-Wallis y p-valor)
 
