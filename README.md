@@ -1,4 +1,5 @@
 # GIFT-PYTHON-FACIL
+<<<<<<< HEAD
 PARA FINES DE PRACTICAR PYTHON NUMPY- PANDAS--- Student Performance in ExamS
 
 Podemos ver que en general la calificación de las tres materias es menor a 70, teniendo la menor calificación en matemáticas la menor calificación en general con un 66 en promedio, mientras que en lectura y escritura la calificación fue mayor con 69 y 68 puntos respectivamente.
@@ -102,3 +103,7 @@ El modelo explica el 20,4 % de la variabilidad del promedio, así que hay otros 
 
 por lo que en conclusion
 El perfil con mayor promedio estimado (82,3) es el de un estudiante con almuerzo estándar, curso completado y padres con maestría, frente a 55,2 para uno con almuerzo reducido, sin curso y padres con high school. Sin embargo, el modelo explica apenas el 20,4 % de la variación del promedio, por lo que existe una amplia variabilidad individual: un estudiante del segundo perfil puede obtener un promedio superior al de uno del primero. Además, al tratarse de datos observacionales, estos resultados muestran asociaciones y no relaciones de causa y efecto."
+=======
+PARA FINES DE ESTUDIAR Y PRACTICAR PYTHON NUMPY- PANDAS--- Student Performance in ExamS
+
+>>>>>>> 1ccfb03 (Actualiza notebook y análisis)
