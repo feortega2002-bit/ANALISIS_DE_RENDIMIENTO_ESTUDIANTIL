@@ -1,4 +1,4 @@
-# PROYECTO DE ANALISIS SOBRE UNA DATA ESTUDIANTIL
+# PROYECTO DE ANALISIS CON PYTHON
 PARA FINES DE PRACTICAR PYTHON NUMPY- PANDAS--- Student Performance in ExamS
 
 Podemos ver que en general la calificación de las tres materias es menor a 70, teniendo la menor calificación en matemáticas la menor calificación en general con un 66 en promedio, mientras que en lectura y escritura la calificación fue mayor con 69 y 68 puntos respectivamente.
